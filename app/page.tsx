@@ -113,6 +113,15 @@ location: https://advertiser.example/lp?click_id=…`}</pre>
             <span className="block text-[11px] text-faint">Photograph, Unsplash License</span>
             <span className="mt-2 block text-ink">/t/ is one port. /s/ is a weighted choice of ports. /pb/ is the return path. An empty port is not a click.</span>
           </figcaption>
+          <svg viewBox="0 0 360 80" className="col-span-full h-16 w-full" role="img" aria-label="Four nodes. A click enters, a redirect leaves, a postback returns, a duplicate stops.">
+            <line x1="30" y1="40" x2="330" y2="40" stroke="#0e7c66" strokeWidth="2" />
+            {["in", "302", "pb", "once"].map((label, index) => (
+              <g key={label}>
+                <circle cx={30 + index * 100} cy="40" r="8" fill={index === 3 ? "#101412" : "#0e7c66"} stroke="#0e7c66" strokeWidth="2" />
+                <text x={30 + index * 100} y="68" textAnchor="middle" fill="#3e4c45" fontFamily="IBM Plex Mono, ui-monospace, monospace" fontSize="11">{label}</text>
+              </g>
+            ))}
+          </svg>
         </figure>
         <section className="border-y border-border bg-night text-night-text">
           <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8">

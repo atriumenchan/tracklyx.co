@@ -50,7 +50,7 @@ export function MarketingFooter() {
           <p className="mt-2 max-w-xs font-sans text-[14px] leading-relaxed">Tracking infrastructure. Every hop is a record.</p>
         </div>
         <FooterColumn title="map" links={NAV.map((item) => [item.label, item.href])} />
-        <FooterColumn title="operator" links={[["sign in", "/login"], ["redirect spec", "/click-tracker"], ["terms", "/terms"], ["privacy", "/privacy"], ["marketing@tracklyx.co", "mailto:marketing@tracklyx.co"]]} />
+        <FooterColumn title="operator" links={[["sign in", "/login"], ["docs", "/docs"], ["redirect spec", "/click-tracker"], ["terms", "/terms"], ["privacy", "/privacy"], ["marketing@tracklyx.co", "mailto:marketing@tracklyx.co"]]} />
       </div>
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-[1180px] flex-wrap justify-between gap-2 px-5 py-4 sm:px-8">
