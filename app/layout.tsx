@@ -1,14 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const fonts = "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap";
+const fonts = "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap";
 
 export const metadata: Metadata = {
   title: { default: "Tracklyx", template: "%s · Tracklyx" },
-  description: "Tracklyx is a click, conversion and payout tracker for affiliate campaigns.",
+  description: "Tracklyx is tracking infrastructure: every hop is recorded, and a rejected hop says why.",
 };
 
-export const viewport: Viewport = { themeColor: "#0b1222" };
+export const viewport: Viewport = { themeColor: "#e7ece9" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

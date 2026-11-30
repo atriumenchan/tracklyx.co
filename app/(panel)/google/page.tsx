@@ -29,7 +29,7 @@ export default async function GooglePage({ searchParams }: { searchParams: Promi
       <GoogleDesk origin={base} />
       <form action={saveGoogleDomain} className="surface-card grid gap-4 p-4 sm:grid-cols-2 sm:p-5">
         <h2 className="font-display text-lg text-ink sm:col-span-2">Customer CNAME</h2>
-        <p className="text-sm text-muted sm:col-span-2">DNS is checked here. The certificate is issued when you add the hostname to the Vercel project. This app does not issue certificates.</p>
+        <p className="text-sm text-muted sm:col-span-2">DNS is checked here. The certificate is issued by the host that serves tracklyx.co. This app does not issue certificates.</p>
         <label className="block text-sm">
           <span className="mb-1 block text-[12px] font-medium text-muted">Hostname</span>
           <input className={inputClass} name="host" placeholder="track.brand.example" />

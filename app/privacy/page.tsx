@@ -10,7 +10,7 @@ export default function PrivacyPage() {
       title="Privacy policy"
       intro={<p>Tracklyx · tracklyx.co · 2 November 2026</p>}
     >
-      <p>Tracklyx runs the click tracker at tracklyx.co. This page describes what that tracker stores when someone opens a tracking link or when an advertiser sends a conversion postback.</p>
+      <p>Tracklyx runs the click tracker at tracklyx.co. The legal entity name for this domain is not confirmed yet. This page describes what that tracker stores when someone opens a tracking link or when an advertiser sends a conversion postback.</p>
 
       <h2>What a click stores</h2>
       <p>When a browser opens a link on tracklyx.co/t/ or tracklyx.co/s/, we store the click id, the time, the IP address, the user agent, device and operating system, the referrer, country, city and ISP when a lookup returns them, and the parameters on the link. Those parameters can include sub1 to sub10, source, p1, gclid, creative, device, and campaignid. We also store the offer, the affiliate, and the landing URL we redirected to.</p>

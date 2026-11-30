@@ -11,7 +11,7 @@ export default function TermsPage() {
       title="Terms of Service"
       intro={<p>Tracklyx · tracklyx.co · Effective 3 November 2026</p>}
     >
-      <p>These terms apply to anyone who signs in to Tracklyx or uses its tracking links, smart links, postback URLs or API (together, the &quot;Service&quot;). Tracklyx (&quot;we&quot;, &quot;us&quot;) operates this service. By using the Service you agree to these terms. If you use it for a company, you confirm you may accept them for that company.</p>
+      <p>These terms apply to anyone who signs in to Tracklyx or uses its tracking links, smart links, postback URLs or API (together, the &quot;Service&quot;). Tracklyx (&quot;we&quot;, &quot;us&quot;) operates this service. The legal entity name for tracklyx.co is not confirmed yet and will be added here when it is. By using the Service you agree to these terms. If you use it for a company, you confirm you may accept them for that company.</p>
 
       <h2>1. Who can use Tracklyx</h2>
       <p>Tracklyx is invite-only. There is no public sign-up. Accounts are created by our team for three roles:</p>

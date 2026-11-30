@@ -8,7 +8,7 @@ import { MoneyChart, ShareBar, TrafficChart } from "@/components/charts";
 import { CopyButton } from "@/components/copy-button";
 import { Icon } from "@/components/icons";
 
-export const metadata = { title: "Dashboard" };
+export const metadata = { title: "Status" };
 
 const RANGES = [7, 14, 30] as const;
 
@@ -38,8 +38,8 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   return (
     <div>
       <PageHeader
-        title="Dashboard"
-        description={`Live totals for ${data.from} to ${data.to}, IST. Fraud and blocked clicks are left out of the totals.`}
+        title="status"
+        description={`${data.from} → ${data.to} IST. Flagged and blocked hops stay out of these counts. Profit = revenue − payout on approved conversions.`}
         action={
           <>
             <Tabs className="" items={RANGES.map((value) => ({ href: `/dashboard?range=${value}`, label: `${value} days`, active: value === days }))} />

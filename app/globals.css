@@ -2,51 +2,51 @@
 
 /* Tracklyx design tokens. Every page, public and signed-in, reads from these. */
 :root {
-  --canvas: #f5f7fb;
-  --page: #ffffff;
-  --surface: #ffffff;
-  --surface-2: #f2f5fa;
-  --surface-3: #e9eef6;
-  --border: #e3e8f0;
-  --border-strong: #cfd7e4;
-  --text: #0e1726;
-  --text-muted: #4f5d75;
-  --text-faint: #8592a8;
+  --canvas: #e7ece9;
+  --page: #f4f7f5;
+  --surface: #f4f7f5;
+  --surface-2: #e1e8e4;
+  --surface-3: #d3ddd7;
+  --border: #c5d1ca;
+  --border-strong: #8fa099;
+  --text: #101412;
+  --text-muted: #3e4c45;
+  --text-faint: #6d7c74;
 
-  --brand: #3554e8;
-  --brand-hover: #2a45cc;
-  --brand-soft: #8fa2ff;
-  --brand-dim: rgba(53, 84, 232, 0.1);
-  --brand-ink: #1c2c8c;
+  --brand: #0e7c66;
+  --brand-hover: #0a5c4c;
+  --brand-soft: #b7e0d4;
+  --brand-dim: rgba(14, 124, 102, 0.14);
+  --brand-ink: #06382e;
 
-  --success: #0f8a5f;
-  --success-dim: rgba(15, 138, 95, 0.11);
-  --warning: #b26a00;
-  --warning-dim: rgba(214, 135, 0, 0.13);
-  --danger: #cc3a3a;
-  --danger-dim: rgba(204, 58, 58, 0.1);
-  --info: #0b7fab;
-  --info-dim: rgba(11, 127, 171, 0.1);
+  --success: #0e7c66;
+  --success-dim: rgba(14, 124, 102, 0.12);
+  --warning: #8a5a12;
+  --warning-dim: rgba(138, 90, 18, 0.12);
+  --danger: #9d2c2c;
+  --danger-dim: rgba(157, 44, 44, 0.1);
+  --info: #245c4e;
+  --info-dim: rgba(14, 124, 102, 0.08);
 
-  --night: #0b1222;
-  --night-2: #121b31;
-  --night-3: #1b2642;
-  --night-border: rgba(255, 255, 255, 0.08);
-  --night-text: #e8ecf6;
-  --night-muted: #93a0bb;
+  --night: #101412;
+  --night-2: #1b221f;
+  --night-3: #26302c;
+  --night-border: rgba(244, 247, 245, 0.14);
+  --night-text: #e7f2ec;
+  --night-muted: #b7c7be;
 
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --shadow-card: 0 1px 2px rgba(14, 23, 38, 0.04), 0 1px 1px rgba(14, 23, 38, 0.02);
-  --shadow-pop: 0 12px 32px -12px rgba(14, 23, 38, 0.22), 0 2px 6px rgba(14, 23, 38, 0.06);
-  --shadow-cta: 0 6px 16px -6px rgba(53, 84, 232, 0.45);
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --shadow-card: none;
+  --shadow-pop: 0 16px 36px -22px rgba(16, 20, 18, 0.45);
+  --shadow-cta: none;
 }
 
 @theme inline {
-  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Geist", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", monospace;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "IBM Plex Mono", ui-monospace, monospace;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
   --color-canvas: var(--canvas);
   --color-page: var(--page);
@@ -151,7 +151,7 @@ a { transition: color 120ms ease; }
 .surface-card table thead th:first-child { border-top-left-radius: calc(var(--radius-md) - 1px); }
 .surface-card table thead th:last-child { border-top-right-radius: calc(var(--radius-md) - 1px); }
 .surface-card table tbody tr { transition: background-color 100ms ease; }
-.surface-card table tbody tr:hover { background: #f8faff; }
+.surface-card table tbody tr:hover { background: #e7f3ee; }
 .surface-card table tbody tr:first-child td { border-top: 0; }
 .surface-card table td a { font-weight: 500; }
 
