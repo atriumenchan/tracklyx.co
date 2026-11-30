@@ -140,7 +140,13 @@ export async function enforceGoogleClick(req: Request, code: string, kind: "link
   if (!read.active) return null;
   if ("error" in read) return failGoogle(req, read.error);
   const clickId = shortCode(12);
-  const context = await loadContext(code, kind);
+  let context: Awaited<ReturnType<typeof loadContext>> = null;
+  try {
+    context = await loadContext(code, kind);
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "";
+    if (!/Supabase is not connected|Set ADMIN_PASSWORD|Database is not ready/i.test(message)) throw error;
+  }
   const campaignId = context ? String(context.offer.id) : code;
   let resolved: ReturnType<typeof resolveGoogleTarget>;
   try {
