@@ -25,7 +25,8 @@ export default async function Home() {
       <MarketingNav />
       <main>
         <section className="border-b border-border">
-          <div className="mx-auto max-w-[1180px] px-5 py-12 sm:px-8">
+          <div className="mx-auto grid max-w-[1180px] items-end gap-8 px-5 py-12 sm:px-8 lg:grid-cols-[1.05fr_0.95fr]">
+            <div>
             <p className="font-mono text-[12px] text-brand">system · tracklyx.co</p>
             <h1 className="mt-3 max-w-3xl font-mono text-[2rem] leading-tight sm:text-[2.7rem]">Every hop is a record. A bad hop says why.</h1>
             <p className="mt-4 max-w-xl text-[16px] leading-relaxed text-muted">Tracklyx is the path a click takes: accepted, stored, redirected, or refused. Conversions are a second hop, matched back to that record. Nothing on this page is a count of live traffic.</p>
@@ -33,6 +34,11 @@ export default async function Home() {
               <Link href="/login" className="bg-brand px-3 py-2 text-white">open status</Link>
               <a href="#paths" className="border border-ink px-3 py-2">read the paths</a>
             </div>
+            </div>
+            <figure>
+              <img src="/photos/racks.jpg" alt="Server cabinets seen through mesh doors, with cable looms and status lights." className="aspect-[4/3] w-full object-cover" />
+              <figcaption className="mt-2 font-mono text-[11px] text-faint">Photograph, Unsplash License. A hop is only a record if you can name the port it landed on.</figcaption>
+            </figure>
           </div>
         </section>
 
@@ -101,6 +107,13 @@ location: https://advertiser.example/lp?click_id=…`}</pre>
           </div>
         </section>
 
+        <figure className="mx-auto grid max-w-[1180px] items-center gap-8 px-5 py-10 sm:px-8 lg:grid-cols-[0.9fr_1.1fr]">
+          <img src="/photos/cables.jpg" alt="Numbered ethernet ports on a patch panel, some connected and some empty." className="aspect-[16/10] w-full object-cover" />
+          <figcaption className="font-mono text-[13px] leading-relaxed text-muted">
+            <span className="block text-[11px] text-faint">Photograph, Unsplash License</span>
+            <span className="mt-2 block text-ink">/t/ is one port. /s/ is a weighted choice of ports. /pb/ is the return path. An empty port is not a click.</span>
+          </figcaption>
+        </figure>
         <section className="border-y border-border bg-night text-night-text">
           <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8">
             <h2 className="font-mono text-[1.35rem] text-brand-soft">refused hops</h2>
