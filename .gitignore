@@ -1,0 +1,13 @@
+node_modules
+.next
+data/*.sqlite
+data/*.sqlite-*
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.vercel
+.env*
+_vendor_rea/
+scripts/campaign-lab/.state.json
+scripts/campaign-lab/results/

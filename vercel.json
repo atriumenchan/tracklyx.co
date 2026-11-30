@@ -1,0 +1,6 @@
+{
+  "regions": ["syd1"],
+  "crons": [
+    { "path": "/api/cron/google-canary", "schedule": "0 3 * * *" }
+  ]
+}
