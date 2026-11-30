@@ -59,6 +59,22 @@ export default async function Home() {
             </table>
           </div>
           <p className="mt-2 font-mono text-[11px] text-faint">Schematic of the live routes. Not a log.</p>
+          <div className="mt-8 border border-ink" aria-label="Illustrative status">
+            <p className="border-b border-ink px-3 py-2 font-mono text-[11px] text-brand">status · illustrative · not live</p>
+            <dl className="grid font-mono text-[13px] sm:grid-cols-3">
+              {[
+                ["clicks", "1"],
+                ["approved", "1"],
+                ["profit", "revenue - payout"],
+              ].map(([k, v]) => (
+                <div key={k} className="border-b border-border px-3 py-3 last:border-b-0 sm:border-b-0 sm:border-r sm:last:border-r-0">
+                  <dt className="text-faint">{k}</dt>
+                  <dd className="mt-1 text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <p className="mt-2 font-mono text-[11px] text-faint">The signed-in status board uses these three fields from the database.</p>
         </section>
 
         <section className="border-y border-border bg-surface">

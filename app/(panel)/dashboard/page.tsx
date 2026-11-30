@@ -96,7 +96,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
                 </tbody>
               </table>
             </div>
-          ) : <EmptyState title="No conversions yet">Conversions appear here as soon as an advertiser postback arrives.</EmptyState>}
+          ) : <EmptyState title="no conversions in this range">{track ? "Open the first tracking link, then send the advertiser postback." : "Create an offer before a hop can match."}</EmptyState>}
         </Card>
         <Card title="Latest clicks" padded={false} action={<Link className={`${linkClass} text-[13px]`} href="/clicks">View all</Link>}>
           {data.recentClicks.length ? (
@@ -112,7 +112,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
                 </li>
               ))}
             </ul>
-          ) : <EmptyState title="No clicks yet">Share a tracking link and clicks show up here in real time.</EmptyState>}
+          ) : <EmptyState title="no clicks in this range" action={track ? <a className={`${btnGhost} ${btnSm}`} href={track}>open the first tracking link</a> : <Link className={`${btnGhost} ${btnSm}`} href="/offers/new">create an offer</Link>}>There is no traffic yet.</EmptyState>}
         </Card>
       </div>
 
