@@ -218,9 +218,17 @@ function redirectTo(url: string) {
 }
 
 export async function handleTrackingClick(req: Request, code: string, kind: "link" | "smart") {
-  const ctx = readContext(req);
-  if (kind === "smart") return (await handleSmart(code, ctx));
-  return (await handleDirect(code, ctx));
+  try {
+    const ctx = readContext(req);
+    if (kind === "smart") return (await handleSmart(code, ctx));
+    return (await handleDirect(code, ctx));
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    if (/Database is not ready|Supabase is not connected|Set ADMIN_PASSWORD/i.test(message)) {
+      return Response.json({ error: "This tracker has no database connected yet." }, { status: 503, headers: { "cache-control": "no-store" } });
+    }
+    throw error;
+  }
 }
 
 type DirectRow = {
