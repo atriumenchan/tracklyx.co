@@ -13,6 +13,7 @@ const globalForDb = globalThis as unknown as {
   trackierDb?: DatabaseSync;
   trackierPg?: Sql;
   trackierReady?: Promise<void>;
+  trackierMissing?: boolean;
 };
 const txStore = new AsyncLocalStorage<Sql>();
 const settingCache = new Map<string, { value: string; at: number }>();
@@ -82,7 +83,7 @@ function ensure() {
         if (!process.env.VERCEL) await migrateRemote();
       } else if (kind === "supabase") {
         if (!process.env.VERCEL) await migrateRemote();
-      } else if (process.env.VERCEL) throw new Error("Supabase is not connected.");
+      } else if (process.env.VERCEL) globalForDb.trackierMissing = true;
       else await initSqlite();
     })();
   }
@@ -161,8 +162,13 @@ function pgClient() {
   return globalForDb.trackierPg;
 }
 
+function requireDatabase() {
+  if (globalForDb.trackierMissing) throw new Error("Database is not ready.");
+}
+
 export async function all<T>(sql: string, ...params: Param[]): Promise<T[]> {
   await ensure();
+  requireDatabase();
   const kind = driver();
   if (kind === "sqlite") return sqlite().prepare(sql).all(...params) as T[];
   if (kind === "supabase") {
@@ -190,6 +196,7 @@ export async function insertAndId(sql: string, params: Param[], lookupSql: strin
 
 export async function run(sql: string, ...params: Param[]) {
   await ensure();
+  requireDatabase();
   const kind = driver();
   if (kind === "sqlite") {
     const result = sqlite().prepare(sql).run(...params);
